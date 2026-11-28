@@ -1,42 +1,12 @@
 {
-  "generated_at": "2026-11-28T21:28:14.504222Z",
-  "lido_buffer_eth": "2725.353991968719923079",
+  "generated_at": "2026-11-28T21:38:14.509884Z",
+  "lido_buffer_eth": "2822.536927729086368429",
   "lido_withdrawal_queue_eth": "30891.312755854056529479",
   "predictions": [
     {
-      "exit_validators": 31,
-      "exited_validators": 31,
+      "exit_validators": 28,
+      "exited_validators": 28,
       "exiting_validators": [
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
-        },
         {
           "balance_eth": "32.000875944",
           "balance_gwei": "32000875944",
@@ -318,49 +288,19 @@
           "withdrawable_epoch": 491896
         }
       ],
-      "exits_eth": "992.486381325",
-      "full_withdrawal_validators": 31,
+      "exits_eth": "896.468464601",
+      "full_withdrawal_validators": 28,
       "label": "11-29",
       "queued_exit_validators": 0,
-      "rewards_eth": "154.238683052",
+      "rewards_eth": "153.299879915",
       "target_datetime": "2026-11-29T12:21:59Z",
-      "total_eth": "1146.725064377",
-      "validators": 11721
+      "total_eth": "1049.768344516",
+      "validators": 11637
     },
     {
-      "exit_validators": 561,
-      "exited_validators": 555,
+      "exit_validators": 552,
+      "exited_validators": 552,
       "exiting_validators": [
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
-        },
         {
           "balance_eth": "32.000875944",
           "balance_gwei": "32000875944",
@@ -5880,80 +5820,20 @@
           "status": "exited",
           "validator_index": 2375518,
           "withdrawable_epoch": 491641
-        },
-        {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
         }
       ],
-      "exits_eth": "17956.105702642",
-      "full_withdrawal_validators": 561,
+      "exits_eth": "17668.033987162",
+      "full_withdrawal_validators": 552,
       "label": "11-30",
-      "queued_exit_validators": 6,
-      "rewards_eth": "1453.330343036",
+      "queued_exit_validators": 0,
+      "rewards_eth": "1452.960635662",
       "target_datetime": "2026-11-30T12:21:59Z",
-      "total_eth": "19409.436045678",
-      "validators": 49308
+      "total_eth": "19120.994622824",
+      "validators": 49178
     },
     {
-      "exit_validators": 985,
-      "exited_validators": 979,
+      "exit_validators": 976,
+      "exited_validators": 976,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -8044,36 +7924,6 @@
           "status": "exited",
           "validator_index": 616723,
           "withdrawable_epoch": 492421
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -13596,66 +13446,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -15806,18 +15596,18 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "31526.605548648",
-      "full_withdrawal_validators": 985,
+      "exits_eth": "31238.533833168",
+      "full_withdrawal_validators": 976,
       "label": "12-01",
-      "queued_exit_validators": 6,
-      "rewards_eth": "1806.155948066",
+      "queued_exit_validators": 0,
+      "rewards_eth": "1806.35796699",
       "target_datetime": "2026-12-01T12:21:59Z",
-      "total_eth": "33332.761496714",
-      "validators": 86557
+      "total_eth": "33044.891800158",
+      "validators": 86463
     },
     {
-      "exit_validators": 986,
-      "exited_validators": 980,
+      "exit_validators": 977,
+      "exited_validators": 977,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -17918,36 +17708,6 @@
           "status": "exited",
           "validator_index": 645154,
           "withdrawable_epoch": 492421
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -23470,66 +23230,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -25680,18 +25380,18 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "31558.610800364",
-      "full_withdrawal_validators": 986,
+      "exits_eth": "31270.539084884",
+      "full_withdrawal_validators": 977,
       "label": "12-02",
-      "queued_exit_validators": 6,
-      "rewards_eth": "2209.172780198",
+      "queued_exit_validators": 0,
+      "rewards_eth": "2209.738038126",
       "target_datetime": "2026-12-02T12:21:59Z",
-      "total_eth": "33767.783580562",
-      "validators": 142430
+      "total_eth": "33480.277123010",
+      "validators": 142299
     },
     {
-      "exit_validators": 1117,
-      "exited_validators": 1111,
+      "exit_validators": 1108,
+      "exited_validators": 1108,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -29102,36 +28802,6 @@
           "status": "exited",
           "validator_index": 1427621,
           "withdrawable_epoch": 492438
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -34654,66 +34324,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -36864,18 +36474,18 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "35750.968827329",
-      "full_withdrawal_validators": 1117,
+      "exits_eth": "35462.897111849",
+      "full_withdrawal_validators": 1108,
       "label": "12-03",
-      "queued_exit_validators": 6,
-      "rewards_eth": "2311.493787098",
+      "queued_exit_validators": 0,
+      "rewards_eth": "2312.230688102",
       "target_datetime": "2026-12-03T12:21:59Z",
-      "total_eth": "38062.462614427",
-      "validators": 162843
+      "total_eth": "37775.127799951",
+      "validators": 162712
     },
     {
-      "exit_validators": 1129,
-      "exited_validators": 1123,
+      "exit_validators": 1120,
+      "exited_validators": 1120,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -40406,36 +40016,6 @@
           "status": "exited",
           "validator_index": 1721892,
           "withdrawable_epoch": 492100
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -45958,66 +45538,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -48168,18 +47688,18 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "36134.968827329",
-      "full_withdrawal_validators": 1129,
+      "exits_eth": "35846.897111849",
+      "full_withdrawal_validators": 1120,
       "label": "12-04",
-      "queued_exit_validators": 6,
-      "rewards_eth": "2328.002672697",
+      "queued_exit_validators": 0,
+      "rewards_eth": "2328.787090062",
       "target_datetime": "2026-12-04T12:21:59Z",
-      "total_eth": "38462.971500026",
-      "validators": 168559
+      "total_eth": "38175.684201911",
+      "validators": 168428
     },
     {
-      "exit_validators": 1129,
-      "exited_validators": 1123,
+      "exit_validators": 1120,
+      "exited_validators": 1120,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -51710,36 +51230,6 @@
           "status": "exited",
           "validator_index": 1721892,
           "withdrawable_epoch": 492100
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -57262,66 +56752,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -59472,18 +58902,18 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "36134.968827329",
-      "full_withdrawal_validators": 1129,
+      "exits_eth": "35846.897111849",
+      "full_withdrawal_validators": 1120,
       "label": "12-05",
-      "queued_exit_validators": 6,
-      "rewards_eth": "2333.003371953",
+      "queued_exit_validators": 0,
+      "rewards_eth": "2333.829612466",
       "target_datetime": "2026-12-05T12:21:59Z",
-      "total_eth": "38467.972199282",
-      "validators": 173554
+      "total_eth": "38180.726724315",
+      "validators": 173423
     },
     {
-      "exit_validators": 1129,
-      "exited_validators": 1123,
+      "exit_validators": 1120,
+      "exited_validators": 1120,
       "exiting_validators": [
         {
           "balance_eth": "32.005761011",
@@ -63014,36 +62444,6 @@
           "status": "exited",
           "validator_index": 1721892,
           "withdrawable_epoch": 492100
-        },
-        {
-          "balance_eth": "32.005957394",
-          "balance_gwei": "32005957394",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114965,
-          "withdrawable_epoch": 491895
-        },
-        {
-          "balance_eth": "32.005971413",
-          "balance_gwei": "32005971413",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114966,
-          "withdrawable_epoch": 491897
-        },
-        {
-          "balance_eth": "32.005987917",
-          "balance_gwei": "32005987917",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exited",
-          "validator_index": 2114967,
-          "withdrawable_epoch": 491898
         },
         {
           "balance_eth": "32.000875944",
@@ -68566,66 +67966,6 @@
           "withdrawable_epoch": 491641
         },
         {
-          "balance_eth": "32.008964139",
-          "balance_gwei": "32008964139",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391438,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008964067",
-          "balance_gwei": "32008964067",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391439,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008970183",
-          "balance_gwei": "32008970183",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391440,
-          "withdrawable_epoch": 492650
-        },
-        {
-          "balance_eth": "32.008962002",
-          "balance_gwei": "32008962002",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391441,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008970212",
-          "balance_gwei": "32008970212",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391442,
-          "withdrawable_epoch": 492649
-        },
-        {
-          "balance_eth": "32.008968153",
-          "balance_gwei": "32008968153",
-          "effective_balance_eth": "32",
-          "effective_balance_gwei": "32000000000",
-          "full_balance_available_at_period_end": true,
-          "status": "exiting_online",
-          "validator_index": 2391443,
-          "withdrawable_epoch": 492649
-        },
-        {
           "balance_eth": "32.002838282",
           "balance_gwei": "32002838282",
           "effective_balance_eth": "32",
@@ -70776,14 +70116,14 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "36134.968827329",
-      "full_withdrawal_validators": 1129,
+      "exits_eth": "35846.897111849",
+      "full_withdrawal_validators": 1120,
       "label": "12-06",
-      "queued_exit_validators": 6,
-      "rewards_eth": "2333.003371953",
+      "queued_exit_validators": 0,
+      "rewards_eth": "2333.829612466",
       "target_datetime": "2026-12-06T12:21:59Z",
-      "total_eth": "38467.972199282",
-      "validators": 173554
+      "total_eth": "38180.726724315",
+      "validators": 173423
     }
   ],
   "refresh_interval_seconds": 600
