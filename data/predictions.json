@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:47:19.218905Z",
-  "lido_buffer_eth": "4615.551610913898803174",
+  "generated_at": "2026-11-29T11:57:19.228843Z",
+  "lido_buffer_eth": "4625.525434155870576477",
   "lido_withdrawal_queue_eth": "33147.310031375745944432",
   "predictions": [
     {
@@ -11,10 +11,10 @@
       "full_withdrawal_validators": 0,
       "label": "11-29",
       "queued_exit_validators": 0,
-      "rewards_eth": "19.315089741",
+      "rewards_eth": "15.418255598",
       "target_datetime": "2026-11-29T12:21:59Z",
-      "total_eth": "19.315089741",
-      "validators": 1408
+      "total_eth": "15.418255598",
+      "validators": 1108
     },
     {
       "exit_validators": 524,
@@ -5265,10 +5265,10 @@
       "full_withdrawal_validators": 524,
       "label": "11-30",
       "queued_exit_validators": 0,
-      "rewards_eth": "1470.258023433",
+      "rewards_eth": "1468.690885543",
       "target_datetime": "2026-11-30T12:21:59Z",
-      "total_eth": "18241.823545994",
-      "validators": 38897
+      "total_eth": "18240.256408104",
+      "validators": 38596
     },
     {
       "exit_validators": 948,
@@ -14759,10 +14759,10 @@
       "full_withdrawal_validators": 948,
       "label": "12-01",
       "queued_exit_validators": 0,
-      "rewards_eth": "1872.061263505",
+      "rewards_eth": "1871.194668716",
       "target_datetime": "2026-12-01T12:21:59Z",
-      "total_eth": "32214.126632072",
-      "validators": 76154
+      "total_eth": "32213.260037283",
+      "validators": 75853
     },
     {
       "exit_validators": 949,
@@ -24263,10 +24263,10 @@
       "full_withdrawal_validators": 949,
       "label": "12-02",
       "queued_exit_validators": 0,
-      "rewards_eth": "2343.176149099",
+      "rewards_eth": "2343.351027318",
       "target_datetime": "2026-12-02T12:21:59Z",
-      "total_eth": "32717.246769382",
-      "validators": 131449
+      "total_eth": "32717.421647601",
+      "validators": 131148
     },
     {
       "exit_validators": 1080,
@@ -35077,10 +35077,10 @@
       "full_withdrawal_validators": 1080,
       "label": "12-03",
       "queued_exit_validators": 0,
-      "rewards_eth": "2469.206397583",
+      "rewards_eth": "2469.721780252",
       "target_datetime": "2026-12-03T12:21:59Z",
-      "total_eth": "37035.635044831",
-      "validators": 151445
+      "total_eth": "37036.150427500",
+      "validators": 151144
     },
     {
       "exit_validators": 1092,
@@ -46011,10 +46011,10 @@
       "full_withdrawal_validators": 1092,
       "label": "12-04",
       "queued_exit_validators": 0,
-      "rewards_eth": "2493.640989464",
+      "rewards_eth": "2494.253733433",
       "target_datetime": "2026-12-04T12:21:59Z",
-      "total_eth": "37444.069636712",
-      "validators": 157264
+      "total_eth": "37444.682380681",
+      "validators": 156963
     },
     {
       "exit_validators": 1092,
@@ -56945,13 +56945,13 @@
       "full_withdrawal_validators": 1092,
       "label": "12-05",
       "queued_exit_validators": 0,
-      "rewards_eth": "2507.786781007",
+      "rewards_eth": "2508.533036695",
       "target_datetime": "2026-12-05T12:21:59Z",
-      "total_eth": "37458.215428255",
-      "validators": 165082
+      "total_eth": "37458.961683943",
+      "validators": 164781
     },
     {
-      "exit_validators": 1092,
+      "exit_validators": 1093,
       "exited_validators": 1092,
       "exiting_validators": [
         {
@@ -60483,6 +60483,16 @@
           "status": "exited",
           "validator_index": 1721892,
           "withdrawable_epoch": 492100
+        },
+        {
+          "balance_eth": "32.000032559",
+          "balance_gwei": "32000032559",
+          "effective_balance_eth": "32",
+          "effective_balance_gwei": "32000000000",
+          "full_balance_available_at_period_end": true,
+          "status": "exiting_online",
+          "validator_index": 2210084,
+          "withdrawable_epoch": 492787
         },
         {
           "balance_eth": "32.008399789",
@@ -67875,14 +67885,14 @@
           "withdrawable_epoch": 492438
         }
       ],
-      "exits_eth": "34950.428647248",
-      "full_withdrawal_validators": 1092,
+      "exits_eth": "34982.428679807",
+      "full_withdrawal_validators": 1093,
       "label": "12-06",
-      "queued_exit_validators": 0,
-      "rewards_eth": "2509.853170613",
+      "queued_exit_validators": 1,
+      "rewards_eth": "2510.720098216",
       "target_datetime": "2026-12-06T12:21:59Z",
-      "total_eth": "37460.281817861",
-      "validators": 171688
+      "total_eth": "37493.148778023",
+      "validators": 172038
     }
   ],
   "refresh_interval_seconds": 600
